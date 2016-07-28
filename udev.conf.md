@@ -1,3 +1,6 @@
+Руководство [UDEV](http://man7.org/linux/man-pages/man7/udev.7.html)
+
+
 The initial syslog(3) priority: "err", "info", "debug" or its
 numerical equivalent. For runtime debugging, the daemons internal
 state can be changed with: "udevadm control --log-priority=<value>".
