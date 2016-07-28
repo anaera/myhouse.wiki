@@ -4,7 +4,7 @@ Welcome to the myhouse wiki!
 
 За основу взята платформа [OPENHAB](https://github.com/openhab/openhab/wiki).
 
-Данные в OPENHAB поступают через  привязки элементов управления ([binding of items](https://github.com/openhab/openhab/wiki/Bindings)) и непосредственно на шину событий OPENHAB через механизм RESTAPI.
+Данные в OPENHAB поступают через  привязки элементов управления ([binding of items](https://github.com/openhab/openhab/wiki/Bindings)) и непосредственно на шину событий OPENHAB через механизм [RESTAPI](https://github.com/openhab/openhab/wiki/REST-API).
 
 Используются основные привязки элементов управления для протокола 1Wire и MQTT.
 
