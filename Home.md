@@ -2,7 +2,7 @@ Welcome to the myhouse wiki!
 
 Компоненты управления
 
-За основу взята платформа OPENHAB.
+За основу взята платформа [OPENHAB](https://github.com/openhab/openhab/wiki).
 
 Данные в OPENHAB поступают через  привязки элементов управления (binding of items) и непосредственно на шину событий OPENHAB через механизм RESTAPI.
 
