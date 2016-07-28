@@ -15,6 +15,6 @@ Welcome to the myhouse wiki!
 Транспорт RESTAPI обеспечивается пакетом Tcl  и сервлетом MyRest.Данные RESTAPI поступают через HTTP запросы формируемые в режиме командной строки пакетом Tcl запускаемой периодически пакетом Сron. Этот механизм используется для удаленных коммуникаций (обмена данными) через запросы SMS и SMS оповещения, формируемые пакетом [Gammu-smsd](https://github.com/anaera/myhouse/wiki/Gammu-smsd) для GSM Модема.
 Данные RESTAPI так же поступают через HTTP запросы формируемые сервлетом [MyRest](https://github.com/anaera/myhouse/wiki/MyRest) который служит шлюзом для контроллеров [MegaD](http://www.ab-log.ru/smart-house/1-wire-modules/shop).
 
-Управление подключением USB контроллера устройств 1Wire DALLAS и GSM модема осуществляется на основе правил [UDEV](https://github.com/anaera/myhouse/wiki/udev.conf) и USB_MODESWITCH.
+Управление подключением USB контроллера устройств 1Wire DALLAS и GSM модема осуществляется на основе правил [UDEV](https://github.com/anaera/myhouse/wiki/udev.conf) и [USB_MODESWITCH](https://github.com/anaera/myhouse/wiki/usb_modeswitch).
 
 Ethernet устройства  конфигурируются isc-dhcp-server.
